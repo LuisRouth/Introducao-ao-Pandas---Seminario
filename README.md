@@ -37,7 +37,7 @@ Instalação da biblioteca necessária:
 pip install pandas
 ```
 
-##Como Executar
+## Como Executar
 Certifique-se de que o arquivo vendas.csv esteja na mesma pasta que o script. Execute o comando ou apenas execute o codigo:
 ```
 python Pandas.py
